@@ -1,0 +1,264 @@
+{
+  "foods": [
+    {
+      "id": 1,
+      "name": "Rendang",
+      "origin": "Sumatera Barat",
+      "description": "Rendang adalah masakan daging sapi yang dimasak dengan santan dan rempah-rempah selama berjam-jam hingga kering. Diakui sebagai salah satu masakan terlezat di dunia oleh CNN, rendang kaya akan cita rasa pedas, gurih, dan harum.",
+      "ingredients": [
+        "Daging sapi",
+        "Santan kelapa",
+        "Cabai merah",
+        "Bawang merah",
+        "Bawang putih",
+        "Jahe",
+        "Lengkuas",
+        "Serai",
+        "Daun jeruk",
+        "Daun kunyit"
+      ],
+      "calories": 468,
+      "images": "rendang-daging",
+      "category": "Lauk Pauk",
+      "difficulty": "Sulit",
+      "servingTime": "4-6 jam"
+    },
+    {
+      "id": 2,
+      "name": "Nasi Goreng",
+      "origin": "Jawa",
+      "description": "Nasi goreng adalah masakan nasi yang digoreng dengan bumbu kecap manis, bawang, cabai, dan telur. Salah satu masakan paling populer di Indonesia dan telah mendunia berkat cita rasanya yang lezat dan cara pembuatan yang mudah.",
+      "ingredients": [
+        "Nasi putih",
+        "Telur",
+        "Kecap manis",
+        "Bawang merah",
+        "Bawang putih",
+        "Cabai",
+        "Garam",
+        "Minyak goreng"
+      ],
+      "calories": 330,
+      "category": "Nasi",
+      "difficulty": "Mudah",
+      "servingTime": "15 menit",
+      "images": "nasi goreng"
+    },
+    {
+      "id": 3,
+      "name": "Soto Ayam",
+      "origin": "Jawa Tengah",
+      "description": "Soto ayam adalah sup ayam berkuah kuning yang kaya rempah. Disajikan dengan bihun, telur rebus, tauge, dan kerupuk. Setiap daerah di Indonesia memiliki versi soto ayam yang berbeda, mencerminkan kekayaan kuliner Nusantara.",
+      "ingredients": [
+        "Ayam kampung",
+        "Bihun",
+        "Telur",
+        "Tauge",
+        "Kunyit",
+        "Jahe",
+        "Serai",
+        "Daun salam",
+        "Bawang goreng"
+      ],
+      "calories": 250,
+      "category": "Sup",
+      "difficulty": "Sedang",
+      "servingTime": "1 jam",
+      "images": "soto ayam"
+    },
+    {
+      "id": 4,
+      "name": "Gado-Gado",
+      "origin": "Jakarta",
+      "description": "Gado-gado adalah salad sayuran Indonesia yang disiram saus kacang khas. Mengandung berbagai sayuran rebus, tahu, tempe, dan telur rebus. Saus kacangnya yang legit dan gurih menjadi keistimewaan hidangan sehat ini.",
+      "ingredients": [
+        "Kangkung",
+        "Kacang panjang",
+        "Tauge",
+        "Tahu",
+        "Tempe",
+        "Telur",
+        "Kacang tanah",
+        "Kecap manis",
+        "Cabai"
+      ],
+      "calories": 280,
+      "category": "Sayuran",
+      "difficulty": "Mudah",
+      "servingTime": "30 menit",
+      "images": "gado-gado"
+    },
+    {
+      "id": 5,
+      "name": "Bakso",
+      "origin": "Jawa Timur",
+      "description": "Bakso adalah bola daging yang terbuat dari campuran daging sapi halus dengan tepung tapioka. Disajikan dalam kuah kaldu gurih dengan mi, tahu, dan sayuran. Bakso sangat populer di seluruh Indonesia dan mudah ditemukan di berbagai sudut kota.",
+      "ingredients": [
+        "Daging sapi",
+        "Tepung tapioka",
+        "Bawang putih",
+        "Garam",
+        "Merica",
+        "Kaldu sapi",
+        "Mi",
+        "Tahu"
+      ],
+      "calories": 295,
+      "category": "Sup",
+      "difficulty": "Sedang",
+      "servingTime": "2 jam",
+      "images": "bakso"
+    },
+    {
+      "id": 6,
+      "name": "Pempek",
+      "origin": "Palembang",
+      "description": "Pempek adalah makanan khas Palembang yang terbuat dari ikan dan sagu. Disajikan dengan kuah cuko yang asam manis pedas. Pempek memiliki berbagai bentuk seperti kapal selam, lenjer, dan adaan, dan telah menjadi kuliner ikonik Indonesia.",
+      "ingredients": [
+        "Ikan tenggiri",
+        "Tepung sagu",
+        "Telur",
+        "Bawang putih",
+        "Garam",
+        "Gula merah",
+        "Cuka",
+        "Cabai"
+      ],
+      "calories": 320,
+      "category": "Camilan",
+      "difficulty": "Sedang",
+      "servingTime": "1.5 jam",
+      "images": "pempek"
+    },
+    {
+      "id": 7,
+      "name": "Rawon",
+      "origin": "Jawa Timur",
+      "description": "Rawon adalah sup daging sapi berkuah hitam yang menggunakan kluwek sebagai bahan pewarna dan pemberi rasa. Kuahnya yang berwarna hitam pekat dan kaya rempah membuat rawon menjadi salah satu masakan paling unik di dunia.",
+      "ingredients": [
+        "Daging sapi",
+        "Kluwek",
+        "Bawang merah",
+        "Bawang putih",
+        "Lengkuas",
+        "Serai",
+        "Daun salam",
+        "Kunyit",
+        "Ketumbar"
+      ],
+      "calories": 310,
+      "category": "Sup",
+      "difficulty": "Sedang",
+      "servingTime": "2 jam",
+      "images": "rawon"
+    },
+    {
+      "id": 8,
+      "name": "Nasi Padang",
+      "origin": "Sumatera Barat",
+      "description": "Nasi Padang adalah hidangan nasi putih yang disajikan dengan berbagai lauk khas Minangkabau. Cara penyajiannya yang unik dengan banyak hidangan di meja membuat pengalaman makan Nasi Padang sangat istimewa dan meriah.",
+      "ingredients": [
+        "Nasi putih",
+        "Rendang",
+        "Gulai ayam",
+        "Perkedel",
+        "Sambal hijau",
+        "Sayur nangka",
+        "Telur balado"
+      ],
+      "calories": 520,
+      "category": "Nasi",
+      "difficulty": "Sulit",
+      "servingTime": "3 jam",
+      "images": "nasi-padang"
+    },
+    {
+      "id": 9,
+      "name": "Mie Aceh",
+      "origin": "Aceh",
+      "description": "Mie Aceh adalah mie goreng atau berkuah khas Aceh yang pedas dan kaya rempah. Disajikan dengan seafood atau daging kambing, mie Aceh memiliki cita rasa yang sangat kuat dan menggugah selera, mencerminkan pengaruh budaya Timur Tengah.",
+      "ingredients": [
+        "Mie kuning",
+        "Udang",
+        "Cumi",
+        "Bawang merah",
+        "Bawang putih",
+        "Cabai",
+        "Kari",
+        "Tomat",
+        "Kol"
+      ],
+      "calories": 380,
+      "category": "Mie",
+      "difficulty": "Sedang",
+      "servingTime": "30 menit",
+      "images": "mie-aceh"
+    },
+    {
+      "id": 10,
+      "name": "Ayam Betutu",
+      "origin": "Bali",
+      "description": "Ayam Betutu adalah ayam panggang khas Bali yang dimasak dengan bumbu base genep (bumbu lengkap Bali). Dibungkus daun pisang dan dimasak dalam sekam padi selama berjam-jam, menghasilkan daging yang empuk dan sangat kaya rasa.",
+      "ingredients": [
+        "Ayam",
+        "Daun pisang",
+        "Bawang merah",
+        "Bawang putih",
+        "Cabai",
+        "Jahe",
+        "Kunyit",
+        "Kencur",
+        "Serai",
+        "Daun jeruk"
+      ],
+      "calories": 420,
+      "category": "Lauk Pauk",
+      "difficulty": "Sulit",
+      "servingTime": "5 jam",
+      "images": "ayam-betutu"
+    },
+    {
+      "id": 11,
+      "name": "Sate Madura",
+      "origin": "Madura",
+      "description": "Sate Madura adalah sate ayam atau kambing khas Madura yang terkenal dengan saus kacangnya yang lezat. Dagingnya yang empuk dan bumbu yang meresap sempurna menjadikan sate Madura salah satu varian sate paling digemari di seluruh Indonesia.",
+      "ingredients": [
+        "Daging ayam/kambing",
+        "Kecap manis",
+        "Bawang putih",
+        "Ketumbar",
+        "Kacang tanah",
+        "Cabai",
+        "Bawang goreng",
+        "Lontong"
+      ],
+      "calories": 340,
+      "category": "Lauk Pauk",
+      "difficulty": "Sedang",
+      "servingTime": "45 menit",
+      "images": "sate-madura"
+    },
+    {
+      "id": 12,
+      "name": "Gudeg",
+      "origin": "Yogyakarta",
+      "description": "Gudeg adalah masakan nangka muda yang dimasak dengan santan dan gula aren hingga berwarna cokelat kemerahan. Khas Yogyakarta dengan rasa manis yang unik, biasa disajikan dengan nasi, ayam opor, krecek, dan sambal goreng.",
+      "ingredients": [
+        "Nangka muda",
+        "Santan",
+        "Gula aren",
+        "Daun salam",
+        "Lengkuas",
+        "Bawang merah",
+        "Bawang putih",
+        "Ketumbar",
+        "Ayam"
+      ],
+      "calories": 290,
+      "category": "Lauk Pauk",
+      "difficulty": "Sedang",
+      "servingTime": "3 jam",
+      "images": "gudeg"
+    }
+  ]
+}
